@@ -51,6 +51,7 @@ Você fala direto com quem faz. Usamos IA como apoio em requisitos, protótipos 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
@@ -58,7 +59,7 @@ Você fala direto com quem faz. Usamos IA como apoio em requisitos, protótipos 
 
 - TypeScript estrito, Server Components por padrão e acessibilidade (contraste AA, `jsx-a11y`) desde o início.
 - Um fato mora em um lugar só: textos em `content/`, dados do negócio em um arquivo central.
-- Fluxo `staging → main`, PR com lint e CI, squash merge. Ninguém faz push direto em `main`.
+- Tudo por PR com lint e CI, squash merge; clientes com homologação ganham `staging → main`. Ninguém faz push direto em `main`.
 - Design system enxuto, com poucos tokens e papéis claros.
 
 ## Vamos conversar?
